@@ -199,9 +199,9 @@
 - Types of beat rests
   - see table above.
 - Beat rest: first exercise
-  - Practice this: [](images/43.png)
+  - Practice this: ![alt text](images/43.png)
 - Beat rest: second exercise
-  - Practice this: [](images/44.png)
+  - Practice this: ![alt text](images/44.png)
 - Beat rest: third exercise
 - Ties and slurs
 - Up and down bows
