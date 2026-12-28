@@ -113,8 +113,12 @@
     - 1 finger per time and ascending speed per turn
     - riase 2 sibling fingers per time (1,2 then 3,4)![Hammer exercise, step two](./images/27.png)
     - raise 2 non adjacent fingures such 1,3 then 2,4 ![Hammer exercise, step three](./images/28.png)
-- Second exercise: hammers
-- Third exercise: hammers
+- Second exercise: hammers - On the fingerboard
+  - you need to have a gap here: ![alt text](images/29.png)
+  - Use fingers tips only and press the string with all 4 then start by raise one finger tip one by one and increase the speed ![alt text](images/30.png)
+  - Use different strings
+- Third exercise: hammers - With the Bow
+  - the same as second exercise but use the bow
 
 ### Summary
 
