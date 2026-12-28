@@ -134,7 +134,7 @@
 - Pizzicato means plucking the strings with the fingers, while arco means playing the strings with the bow.
 - Stickers help develop muscle memory for placing the fingers in the correct positions.
 
-## Module 2: Reading Music with the Violin
+## Module 2: Reading Music with the Violin  
 
 ### Learning Outcomes
 
@@ -150,18 +150,28 @@
 ### 1. Reading Music with the Violin, Part 1
 
 - Why learn to read music?
+  - Many reasons, one thing is play the song exactly like the native songer.
 - Stave notation and an introduction to the C major scale
+  - Clefs: many clefs such Treble clef (used for violin), Bass clef (usually used for Cellos music and double bass music)
+  - No Key signature for C Major scale because no accidentals.
+  - Stave notation: ![alt text](images/40.png)
 - Reading open strings on the violin
-- Open-string exercise
+  - G3 D4 A4 E5 (low to high)
+- Open-string exercise 
+  - Practice this: ![alt text](images/41.png)
 - First position on the violin
 
 ### 2. Reading Music with the Violin, Part 2
 
 - Introduction to fingering
+  - Discover this piece: ![alt text](images/42.png)
 - Fingering on the G string
 - Fingering on the D string
 - Fingering on the A and E strings
 - Tone versus semitone
+  - In piano, distance between two adjacent white keys is 1 tone and a semitone between white key and the black key.
+  - In sound terms, you move 1 tone when increase freq by 100 cents (50 cents for semitone)
+  - Important: From A to G, 100 cents between each except between B,C and E,F which are 50 cents (semitones)
 - Understanding sharps and flats
 - Sharps and flats on the violin
 
@@ -173,16 +183,25 @@
   - The above number means how many beats in one bar
   - the bottom number show up what is the duration for one beat
 - Duration and note length ![alt text](images/33.png)
-- Reading duration: first exercise
-- Reading duration: second exercise
-- Reading duration: third exercise
+  - If you see dot this makes note longer for half of this note ![alt text](images/34.png)
+- Reading duration: first exercise **4/4**
+  - One way, count beats with your mouth and play the rhythm with violin ![alt text](images/35.png)
+  - Count 1,2,3,4 1,2,3,4 ...
+- Reading duration: second exercise **2/4**
+  - Do this: ![alt text](images/36.png)
+- Reading duration: third exercise **3/4**
+  - Here 3/4 which means three beats per one bar ![alt text](images/37.png)
+  - Count 1,2,3 1,2,3 ...
 - Reading duration: fourth exercise
 
 ### 4. Beat, Rest, and Connecting-Note Exercises
 
 - Types of beat rests
+  - see table above.
 - Beat rest: first exercise
+  - Practice this: [](images/43.png)
 - Beat rest: second exercise
+  - Practice this: [](images/44.png)
 - Beat rest: third exercise
 - Ties and slurs
 - Up and down bows
@@ -202,6 +221,8 @@
 - A dot after a note increases its value by half.
 - A tie joins two or more notes of the same pitch, while a slur joins notes of different pitches.
 - Up-bow and down-bow markings indicate the direction in which the bow should move.
+- Table of Music Notes and Rests (quarter note = 1) ![alt text](images/39.png)
+- Cheatsheet of Time Signature ![alt text](images/38.png)
 
 ## Module 3: Intonation and Scales
 
