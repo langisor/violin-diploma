@@ -168,8 +168,11 @@
 ### 3. Reading Music with the Violin, Part 3
 
 - Key signatures
-- Time signatures
-- Duration and note length
+  - Easy way to remember key signatures, the cycles of fifth: ![alt text](images/31.png)
+- Time signatures  ![alt text](images/32.png)
+  - The above number means how many beats in one bar
+  - the bottom number show up what is the duration for one beat
+- Duration and note length ![alt text](images/33.png)
 - Reading duration: first exercise
 - Reading duration: second exercise
 - Reading duration: third exercise
