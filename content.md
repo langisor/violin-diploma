@@ -39,45 +39,45 @@
         - SV-1260
 - Parts of a violin and their functions
   - Sometimes, there are no fine tuners in the tailpiece - thats fine, tune your violin with just tuning pegs(اصابع)
-  - Parts: ![Parts of a violin](../images/131.png)
-  - Full diagram: ![Violin parts diagram](../images/132.jpg.png)
+  - Parts: ![Parts of a violin](./images/131.png)
+  - Full diagram: ![Violin parts diagram](./images/132.jpg.png)
 - Why use a shoulder rest?
   - It fill the gaps between shoulder and chim so the player do not need to rise up his shoulder to keep violin.
   - during use, it should no space and you can free your hands.
 - Parts and types of shoulder rests
   - types: 3/4, 4/4, full size
-  - examples: ![Types of shoulder rests](../images/13.png)
+  - examples: ![Types of shoulder rests](./images/13.png)
 - Building a shoulder rest
-  - Use elastic band and cloth ![Elastic band](../images/11.png) ![Cloth shoulder rest](../images/12.png)
+  - Use elastic band and cloth ![Elastic band](./images/11.png) ![Cloth shoulder rest](./images/12.png)
 - Attaching a shoulder rest
-  - Curved place should placed at the shoulder.![Shoulder rest placement](../images/14.png)
-  - Side view: ![Shoulder rest side view](../images/141.png)
+  - Curved place should placed at the shoulder.![Shoulder rest placement](./images/14.png)
+  - Side view: ![Shoulder rest side view](./images/141.png)
 
 ### 2. How to Handle the Violin and Bow
 
-- Parts of the bow ![Parts of the bow](../images/15.jpeg)
+- Parts of the bow ![Parts of the bow](./images/15.jpeg)
 - Bow-hair tension
   - Should'nt be so high or so low
     - its low when hair is touching the wood during move over the string or hear some noise.
     - its high when loose control of the bow when you play some articulations or sound isn't so full
-    - Usually you should see some space between the hair and the bow wood as image below: ![Bow-hair tension](../images/16.png)
+    - Usually you should see some space between the hair and the bow wood as image below: ![Bow-hair tension](./images/16.png)
 - Why use rosin?
   - its a solid form of _resin_ and help produce sound when grip over strings.
   - for first use of a new bow without rosin, usually will not produce any sound
 - Types of rosin
-  - ![Types of rosin](../images/17.png)
-  - ![Rosin blocks](../images/18.png)
+  - ![Types of rosin](./images/17.png)
+  - ![Rosin blocks](./images/18.png)
   - rule: apply rosin every day if you play 2 or more hours every day.
 - Applying rosin
   - Don't touch the hair with your hand even if you think your fingers are clean (no oil touching the bow)
   - Add more rosin near the frog and the tip
 - How to hold the violin
-  - ![How to hold the violin](../images/19.png) ![Violin holding position](../images/20.png)
+  - ![How to hold the violin](./images/19.png) ![Violin holding position](./images/20.png)
   - Your shoulder should be relax
   - Remembr: The boat on the river movement. Move your elbow under the violin and don't **riase your should**
 - Exercises with the bow
-  - Do the _swing_ exercise by riase up and down the bow ![Bow swing exercise](../images/21.png)
-  - Do the web movement exercise from from to the tip and the opposite ![Bow web movement exercise](../images/22.png)
+  - Do the _swing_ exercise by riase up and down the bow ![Bow swing exercise](./images/21.png)
+  - Do the web movement exercise from from to the tip and the opposite ![Bow web movement exercise](./images/22.png)
 
 ### 3. Violin Tuning and Exercises
 
@@ -89,18 +89,18 @@
 - Arco or pizzicato - In Bow control?
   - **pizz**: Use your fingers just to pluck a string
   - **arco**: Use your bow
-  - This is how it written in the music sheet ![Arco and pizzicato notation](../images/23.png)
+  - This is how it written in the music sheet ![Arco and pizzicato notation](./images/23.png)
 - Bow positioning
   - Be relax to produce clean sound
   - Should between the fingerboard and the bridge
   - Near the bridge called _Sul ponticello_ and _Sul tasto_ when over the fingerboard
-  - Chart of bowing techniques: [Violin Bowing Techniques](<../pdfs/Violin Bowing Techniques A4.pdf>)
+  - Chart of bowing techniques: [Violin Bowing Techniques](./pdfs/Violin%20Bowing%20Techniques%20A4.pdf)
 - Common mistakes in bow control
   - Parallel with the bridge and draw a stright line
   - Use mirror to ensure you parallel
 - Elbow levels in bow control
-  - When reaching the bow tip your small finger (4th) should be stright ![Finger at the bow tip](../images/24.png)
-  - near the frog, the 4th finger should becomes curved ![Finger near the bow frog](../images/25.png)
+  - When reaching the bow tip your small finger (4th) should be stright ![Finger at the bow tip](./images/24.png)
+  - near the frog, the 4th finger should becomes curved ![Finger near the bow frog](./images/25.png)
   - Use elbow level(vertically) to move between strings
 
 ### 4. Stickers on the Violin and Pre-Scale Exercises
@@ -109,10 +109,10 @@
 - Attaching the stickers
 - First exercise: hammers
   - Pre-scale exercise named _hammers_
-  - Hammers have 3 steps ![Hammer exercise, step one](../images/26.png)
+  - Hammers have 3 steps ![Hammer exercise, step one](./images/26.png)
     - 1 finger per time and ascending speed per turn
-    - riase 2 sibling fingers per time (1,2 then 3,4)![Hammer exercise, step two](../images/27.png)
-    - raise 2 non adjacent fingures such 1,3 then 2,4 ![Hammer exercise, step three](../images/28.png)
+    - riase 2 sibling fingers per time (1,2 then 3,4)![Hammer exercise, step two](./images/27.png)
+    - raise 2 non adjacent fingures such 1,3 then 2,4 ![Hammer exercise, step three](./images/28.png)
 - Second exercise: hammers
 - Third exercise: hammers
 

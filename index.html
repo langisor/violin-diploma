@@ -1,22 +1,50 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="light">
 <head>
   <meta charset="utf-8">
-  <title>Document</title>
-  <meta name="description" content="Description">
+  <title>Diploma in Violin Mastery</title>
+  <meta name="description" content="A summary of the Alison Diploma in Violin Mastery course">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf7f2">
+
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/vue.min.css">
+  <link rel="stylesheet" href="./style.css">
+
+  <script>
+    (function () {
+      var savedTheme = localStorage.getItem('violin-diploma-theme');
+      var preferredTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      var theme = savedTheme || preferredTheme;
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
 </head>
 <body>
+  <button
+    id="theme-toggle"
+    class="theme-toggle"
+    type="button"
+    aria-label="Switch to dark theme"
+    title="Switch theme"
+  >
+    <span class="theme-toggle__icon" aria-hidden="true"></span>
+  </button>
+
   <div id="app"></div>
+
   <script>
     window.$docsify = {
-      name: '',
-      repo: ''
-    }
+      name: 'Diploma in Violin Mastery',
+      repo: 'https://github.com/langisor/violin-diploma',
+      homepage: 'content.md',
+      auto2top: true,
+      subMaxLevel: 3,
+      relativePath: false,
+      executeScript: true
+    };
   </script>
-  <!-- Docsify resource -->
   <script src="//cdn.jsdelivr.net/npm/docsify@5"></script>
+  <script src="./theme-toggle.js"></script>
 </body>
 </html>
