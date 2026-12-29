@@ -194,7 +194,9 @@
 - Reading duration: third exercise **3/4**
   - Here 3/4 which means three beats per one bar ![alt text](images/37.png)
   - Count 1,2,3 1,2,3 ... <audio src="./audio/3.mp3" controls></audio>
-- Reading duration: fourth exercise
+- Reading duration: fourth exercise ![alt text](images/45.png)
+  - Clap: <audio src="./audio/4.mp3" controls></audio>
+  - Violin: <audio src="./audio/41.mp3" controls></audio>
 
 ### 4. Beat, Rest, and Connecting-Note Exercises
 
