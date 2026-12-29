@@ -40,7 +40,7 @@
 - Parts of a violin and their functions
   - Sometimes, there are no fine tuners in the tailpiece - thats fine, tune your violin with just tuning pegs(اصابع)
   - Parts: ![Parts of a violin](./images/131.png)
-  - Full diagram: ![Violin parts diagram](./images/132.jpg.png)
+  - Full diagram: ![Violin parts diagram](./images/132.jpg)
 - Why use a shoulder rest?
   - It fill the gaps between shoulder and chim so the player do not need to rise up his shoulder to keep violin.
   - during use, it should no space and you can free your hands.
@@ -72,7 +72,7 @@
   - Don't touch the hair with your hand even if you think your fingers are clean (no oil touching the bow)
   - Add more rosin near the frog and the tip
 - How to hold the violin
-  - ![How to hold the violin](./images/19.png) ![Violin holding position](./images/20.png)
+  - ![How to hold the violin](./images/19.jpg) ![Violin holding position](./images/20.png)
   - Your shoulder should be relax
   - Remembr: The boat on the river movement. Move your elbow under the violin and don't **riase your should**
 - Exercises with the bow
@@ -178,7 +178,7 @@
 ### 3. Reading Music with the Violin, Part 3
 
 - Key signatures
-  - Easy way to remember key signatures, the cycles of fifth: ![alt text](images/31.png)
+  - Easy way to remember key signatures, the cycles of fifth: ![alt text](images/31.webp)
 - Time signatures  ![alt text](images/32.png)
   - The above number means how many beats in one bar
   - the bottom number show up what is the duration for one beat
