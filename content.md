@@ -28,12 +28,12 @@
     - Check the screw - turn easy
     - Should be a stright
   - Violin brands
-    1.  Stentor - around **$100**
+    1. Stentor - around **$100**
         - Student I
         - Student II
         - 1400
         - 1500
-    2.  Cremona - between (**$150 - $500**)
+    2. Cremona - between (**$150 - $500**)
         - SV-150
         - SV-200
         - SV-1260
@@ -136,7 +136,7 @@
 
 ## Module 2: Reading Music with the Violin  
 
-### Learning Outcomes
+### Learning Outcomes - Reading Music with the Violin
 
 - Discuss the benefits and purpose of reading music.
 - Identify common musical symbols and markings.
@@ -157,7 +157,7 @@
   - Stave notation: ![alt text](images/40.png)
 - Reading open strings on the violin
   - G3 D4 A4 E5 (low to high)
-- Open-string exercise 
+- Open-string exercise
   - Practice this: ![alt text](images/41.png)
 - First position on the violin
 
@@ -206,7 +206,7 @@
 - Ties and slurs
 - Up and down bows
 
-### Summary
+### Summary - Reading Music with the Violin
 
 - Reading music is essential for playing with an orchestra and for learning new repertoire.
 - Music is commonly written on a five-line stave with four spaces.
@@ -226,7 +226,7 @@
 
 ## Module 3: Intonation and Scales
 
-### Learning Outcomes
+### Learning Outcomes - Intonation and Scales
 
 - Define intonation.
 - Differentiate between pizzicato and arco.
@@ -277,7 +277,7 @@
 - "Hallelujah"
 - "Harry Potter"
 
-### Summary
+### Summary - Intonation and Scales
 
 - Intonation is the accuracy of a note's pitch.
 - Good intonation can be developed by singing a melody before playing it on the violin.
@@ -294,7 +294,7 @@
 
 ## Module 4: Violin Positions, Articulations, and Chords
 
-### Learning Outcomes
+### Learning Outcomes - Violin Positions, Articulations, and Chords
 
 - Evaluate the effect of placing fingers in different positions on the fingerboard.
 - Outline techniques for changing finger positions.
@@ -363,7 +363,7 @@ The bow leaves the string and makes use of its natural bouncing motion. These ar
 - Developing vibrato
 - Final comments
 
-### Summary
+### Summary - Violin Positions, Articulations, and Chords
 
 - In different pieces, finger positions vary depending on the sharps and flats.
 - The basic principle for playing in second position is the same on every string.
