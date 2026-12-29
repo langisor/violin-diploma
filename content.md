@@ -94,7 +94,7 @@
   - Be relax to produce clean sound
   - Should between the fingerboard and the bridge
   - Near the bridge called _Sul ponticello_ and _Sul tasto_ when over the fingerboard
-  - Chart of bowing techniques: [Violin Bowing Techniques](./pdfs/Violin%20Bowing%20Techniques%20A4.pdf)
+  - Chart of bowing techniques: [Violin Bowing Techniques](./audio/pdfs/1.pdf)
 - Common mistakes in bow control
   - Parallel with the bridge and draw a stright line
   - Use mirror to ensure you parallel
