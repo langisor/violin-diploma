@@ -179,19 +179,21 @@
 
 - Key signatures
   - Easy way to remember key signatures, the cycles of fifth: ![alt text](images/31.webp)
-- Time signatures  ![alt text](images/32.png)
+- Time signatures ![alt text](images/32.png)
   - The above number means how many beats in one bar
   - the bottom number show up what is the duration for one beat
-- Duration and note length ![alt text](images/33.png)
+- Duration and note length  ![alt text](images/33.png)
   - If you see dot this makes note longer for half of this note ![alt text](images/34.png)
 - Reading duration: first exercise **4/4**
   - One way, count beats with your mouth and play the rhythm with violin ![alt text](images/35.png)
-  - Count 1,2,3,4 1,2,3,4 ...
+  - Count 1,2,3,4 1,2,3,4 ... <audio src="./audio/1.mp3" controls></audio>
+
 - Reading duration: second exercise **2/4**
   - Do this: ![alt text](images/36.png)
+  - Count 1,2 1,2 ... <audio src="./audio/2.mp3" controls></audio>
 - Reading duration: third exercise **3/4**
   - Here 3/4 which means three beats per one bar ![alt text](images/37.png)
-  - Count 1,2,3 1,2,3 ...
+  - Count 1,2,3 1,2,3 ... <audio src="./audio/3.mp3" controls></audio>
 - Reading duration: fourth exercise
 
 ### 4. Beat, Rest, and Connecting-Note Exercises
