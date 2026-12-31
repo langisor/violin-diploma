@@ -2,6 +2,8 @@
   var root = document.documentElement;
   var button = document.getElementById('theme-toggle');
   var themeColor = document.querySelector('meta[name="theme-color"]');
+  var scrollToTopButton = document.getElementById('scroll-to-top');
+  var scrollToBottomButton = document.getElementById('scroll-to-bottom');
 
   function updateTheme(theme) {
     root.setAttribute('data-theme', theme);
@@ -19,5 +21,13 @@
     var nextTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     localStorage.setItem('violin-diploma-theme', nextTheme);
     updateTheme(nextTheme);
+  });
+
+  scrollToTopButton.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  scrollToBottomButton.addEventListener('click', function () {
+    window.scrollTo({ top: document.documentElement.scrollHeight, behavior: 'smooth' });
   });
 })();

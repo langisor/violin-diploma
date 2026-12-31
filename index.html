@@ -21,6 +21,16 @@
   </script>
 </head>
 <body>
+  <nav class="related-sites" aria-label="Related sites">
+    <details class="related-sites__menu">
+      <summary>Related sites</summary>
+      <ul>
+        <li><a href="https://violin-practices.netlify.app" target="_blank" rel="noopener noreferrer">Violin Practices</a></li>
+        <li><a href="https://arabic-maqamat.netlify.app" target="_blank" rel="noopener noreferrer">Arabic Maqamat</a></li>
+      </ul>
+    </details>
+  </nav>
+
   <button
     id="theme-toggle"
     class="theme-toggle"
@@ -30,6 +40,14 @@
   >
     <span class="theme-toggle__icon" aria-hidden="true"></span>
   </button>
+  <div class="page-scroll-controls" role="group" aria-label="Page navigation">
+    <button id="scroll-to-top" class="page-scroll-button" type="button" aria-label="Scroll to top" title="Scroll to top">
+      <span aria-hidden="true">↑</span>
+    </button>
+    <button id="scroll-to-bottom" class="page-scroll-button" type="button" aria-label="Scroll to bottom" title="Scroll to bottom">
+      <span aria-hidden="true">↓</span>
+    </button>
+  </div>
 
   <div id="app"></div>
 
